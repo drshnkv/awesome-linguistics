@@ -54,7 +54,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 * [Falko](https://www.linguistik.hu-berlin.de/de/institut/professuren/korpuslinguistik/forschung/falko)
 * [Litkey](https://www.linguistics.ruhr-uni-bochum.de/litkeycorpus/)
 * [OpinionSpam](https://github.com/hdaSprachtechnologie/OpinionSpam)
-* [RunoVerse](https://runoverse.org/) - Corpus platform for 292,092 Finnish and Estonian runosong (oral folk poetry) texts from four folklore collections, with cross-lingual comparison and geographic analysis.
+* [RunoVerse](https://runoverse.org/) - Finnic runosong exploration toolkit: roughly 290,000 oral folk-poetry texts from the Finnish (SKVR, KR, JR) and Estonian (ERAB) folklore collections, with cross-lingual comparison and geographic analysis.
 
 ### Resources
 * [Low Resource Languages](https://github.com/RIchardLitt/low-resource-languages) - A list of resources for conservation, development, and documentation of low resource (human) languages.
